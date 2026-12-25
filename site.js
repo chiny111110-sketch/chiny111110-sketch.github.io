@@ -57,14 +57,3 @@ track();
 const aside = document.querySelector('aside');
 const toggle = aside.querySelector('button');
 const mapPanel = document.querySelector('#map');
-aside.hidden = false;
-toggle.onclick = () => {
-  mapPanel.hidden = !mapPanel.hidden;
-  toggle.setAttribute('aria-expanded',String(!mapPanel.hidden));
-  if (!mapPanel.hidden && !document.querySelector('#globe-script')) {
-    const script = document.createElement('script');
-    script.src = 'globe.js';
-    script.id = 'globe-script';
-    document.body.append(script);
-  }
-};

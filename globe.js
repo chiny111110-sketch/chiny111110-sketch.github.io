@@ -50,3 +50,8 @@ canvas.onpointermove=e=>{
 };
 new MutationObserver(draw).observe(root,{attributes:true,attributeFilter:['data-theme']});
 draw();
+aside.hidden = false;
+toggle.onclick = () => {
+  mapPanel.hidden = !mapPanel.hidden;
+  toggle.setAttribute('aria-expanded',String(!mapPanel.hidden));
+};
