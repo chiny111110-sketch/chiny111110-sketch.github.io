@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ting Chen 陈婷</title>
+  <meta name="description" content="Ting Chen (陈婷) studies efficient and reliable vision-language models, visual token pruning, and hallucination mitigation.">
+  <link rel="canonical" href="https://chiny111110-sketch.github.io/">
+  <link rel="icon" href="assets/monogram.svg">
+  <script>try { if (['light','dark'].includes(localStorage.theme)) document.documentElement.dataset.theme = localStorage.theme } catch {}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#about" class="mark" aria-label="Ting Chen home">TC</a>
+    <nav aria-label="Main">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#honors">Honors</a>
+    </nav>
+    <button id="theme" aria-label="Toggle dark mode" title="Toggle light and dark mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.4 7.4 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g></svg>
+    </button>
+  </div>
+  <div id="progress"></div>
+</header>
+<main class="wrap">
+  <section id="about">
+    <div>
+      <h1>Ting Chen <span lang="zh-Hans">陈婷</span></h1>
+      <p>Hi! I’m <strong>Ting Chen</strong>. I received my B.Eng. in Electrical Engineering from <strong>Shandong University</strong> in 2025. I’ve worked on vision-language models at the <strong>University of Macau</strong> and <strong>Guangdong University of Technology</strong>.</p>
+      <p>My research in <strong>computer vision</strong> asks how models can answer questions about an image accurately with limited computation. I’m especially interested in <strong>visual token pruning</strong> and in reducing <strong>hallucinations</strong> when models describe what they see.</p>
+      <p>In <a href="https://arxiv.org/abs/2605.31429"><strong>YARD</strong></a>, I studied how to detect when a model’s answer goes beyond the evidence in an image. In <a href="https://arxiv.org/abs/2605.29657"><strong>OccamToken</strong></a>, I co-developed a method that adapts the number of visual tokens to both the image and the question, without retraining the model.</p>
+      <p>For research discussions and collaborations, feel free to reach me at <a href="mailto:Chiny111110@gmail.com">Chiny111110@gmail.com</a>.</p>
+      <div class="links">
+        <a href="mailto:Chiny111110@gmail.com">Email</a><span>/</span>
+        <a href="https://scholar.google.com/citations?user=ebzaJZkAAAAJ&amp;hl=en">Google Scholar</a><span>/</span>
+        <a href="https://github.com/chiny111110-sketch">GitHub</a><span>/</span>
+        <a href="assets/Ting-Chen-CV.pdf">CV</a>
+      </div>
+    </div>
+    <figure><img src="assets/ting-chen.jpg" alt="Ting Chen at graduation" width="214" height="214"></figure>
+  </section>
+  <section id="news">
+    <h2>News</h2>
+    <ul class="timeline">
+      <li><time>2026</time><div>Our paper <strong>YARD</strong> was accepted to the main conference at <b>EMNLP 2026</b>!</div></li>
+      <li><time>2026</time><div>We released <a href="https://arxiv.org/abs/2605.29657"><strong>OccamToken</strong></a>, a training-free method for visual token pruning.</div></li>
+      <li><time>2025</time><div>I graduated from <strong>Shandong University</strong> with a B.Eng. in Electrical Engineering.</div></li>
+      <li><time>2025</time><div>Our work on identifying coil parameters from images appeared at <b>IEEE APEC 2025</b>.</div></li>
+    </ul>
+  </section>
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="row">
+      <div class="key"><span class="lead">First Author</span><span class="equal">Co-First Author</span><span>Co-Authored</span></div>
+      <div id="filters" role="group" aria-label="Filter publications" hidden>
+        <button aria-pressed="true" data-view="selected">Selected (2)</button>
+        <button aria-pressed="false" data-view="all">All (3)</button>
+      </div>
+    </div>
+    <div class="papers">
+      <article class="lead">
+        <a class="preview" href="https://arxiv.org/abs/2605.31429"><img src="assets/yard.png" alt="YARD decoding architecture"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2605.31429">YARD: Y-Architecture Register Decoding for Efficient Hallucination Mitigation in Large Vision-Language Models</a></h3>
+          <p><strong>Ting Chen</strong><sup>*</sup>, Geng Li<sup>*</sup>, Guohao Chen<sup>*</sup>, Yu Hu, Guan Huang, Mai Chen, Langsheng Lei, Jun Du</p>
+          <div class="venue"><b>EMNLP 2026 (Main)</b> <a href="https://arxiv.org/abs/2605.31429">Paper</a> <a href="https://arxiv.org/pdf/2605.31429">PDF</a></div>
+        </div>
+      </article>
+      <article class="equal">
+        <a class="preview" href="https://arxiv.org/abs/2605.29657"><img src="assets/occam.png" alt="OccamToken two-stage pruning"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2605.29657">OccamToken: Efficient VLM Inference with Training-Free and Budget-Adaptive Token Pruning</a></h3>
+          <p>Geng Li<sup>*</sup>, Guohao Chen<sup>*</sup>, <strong>Ting Chen</strong><sup>*</sup>, Shilin Shan, Kuangji Zuo, Bofan Lyu, Tuo An, Gen Li, Jianfei Yang</p>
+          <div class="venue"><i>arXiv preprint, 2026</i> <a href="https://arxiv.org/abs/2605.29657">Paper</a> <a href="https://arxiv.org/pdf/2605.29657">PDF</a></div>
+        </div>
+      </article>
+      <article id="apec">
+        <a class="preview" href="https://doi.org/10.1109/APEC48143.2025.10977283"><img src="assets/coils.svg" alt="Predicting coil inductance and quality factor from a photo and frequency"></a>
+        <div>
+          <h3><a href="https://doi.org/10.1109/APEC48143.2025.10977283">Conveniently Identify Coils in Inductive Power Transfer System Using Machine Learning</a></h3>
+          <p>Y. Zhao, M. Lu, <strong>T. Chen</strong>, H. Li, X. Gao, Z. Zhang, M. Fu, S. M. Goetz</p>
+          <div class="venue"><b>IEEE APEC 2025</b> <a href="https://doi.org/10.1109/APEC48143.2025.10977283">Paper</a></div>
+        </div>
+      </article>
+    </div>
+    <small>* Equal contribution.</small>
+  </section>
+  <section id="experience">
+    <h2>Research Experience</h2>
+    <article class="org">
+      <img src="assets/gdut.svg" alt="">
+      <div>
+        <div class="row"><h3>Guangdong University of Technology</h3><span>Guangzhou, China</span></div>
+        <div class="row">Research Intern <span class="date">YARD Project</span></div>
+        <p>I led the design of <strong>YARD</strong>, which compares two decoding paths to identify unsupported predictions while preserving the overall meaning of an image.</p>
+      </div>
+    </article>
+    <article class="org">
+      <img src="assets/um.svg" alt="">
+      <div>
+        <div class="row"><h3>University of Macau</h3><span>Macau SAR, China</span></div>
+        <div class="row">Research Assistant <span class="date">2025 – May 2026</span></div>
+        <p>I co-led <strong>OccamToken</strong> and tested how well it removes redundant visual tokens on LLaVA-NeXT, LLaVA-v1.5, and Qwen3-VL.</p>
+      </div>
+    </article>
+    <article class="org">
+      <img src="assets/sdu.svg" alt="">
+      <div>
+        <div class="row"><h3>Shandong University</h3><span>Shandong, China</span></div>
+        <div class="row">Student Researcher <span class="date">Sep 2024 – Jun 2025</span></div>
+        <p>I studied how two reinforcement learning agents could coordinate job scheduling and data transfers across data centers while accounting for electricity prices and deadlines.</p>
+      </div>
+    </article>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <article class="org">
+      <img src="assets/sdu.svg" alt="">
+      <div>
+        <div class="row"><h3>Shandong University</h3><span>Shandong, China</span></div>
+        <div class="row">B.Eng. in Electrical Engineering <span class="date">2021 – 2025</span></div>
+      </div>
+    </article>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <p><strong>Programming &amp; Tools</strong> · Python, C/C++, MATLAB, Linux, LaTeX, PyTorch, OpenCV</p>
+    <p><strong>Research</strong> · Multimodal learning, efficient inference, model evaluation, reinforcement learning</p>
+  </section>
+  <section id="honors">
+    <h2>Honors &amp; Awards</h2>
+    <p><b>Academic Innovation Specialty Scholarship</b>, Shandong University</p>
+    <p><strong>Academic Scholarship</strong>, Shandong University</p>
+  </section>
+  <aside hidden>
+    <button aria-expanded="false" aria-controls="map">✈️ &nbsp;Research Map</button>
+    <div id="map" hidden>
+      <canvas width="560" height="560" aria-label="Globe showing the locations of my research institutions"></canvas>
+      <div class="places" role="group" aria-label="Focus on a research location">
+        <button aria-pressed="true">Shandong</button>
+        <button aria-pressed="false">Macau</button>
+        <button aria-pressed="false">Guangzhou</button>
+      </div>
+      <p aria-live="polite">Shandong University</p>
+    </div>
+  </aside>
+  <footer class="row">
+    <span>© 2026 Ting Chen.</span>
+    <div>
+      <a href="mailto:Chiny111110@gmail.com">Chiny111110@gmail.com</a>
+      <a href="https://scholar.google.com/citations?user=ebzaJZkAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/chiny111110-sketch">GitHub</a>
+      <a href="assets/Ting-Chen-CV.pdf">CV (PDF)</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

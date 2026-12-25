@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 178" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" fill="#243448" font-size="14">
+ <defs>
+  <marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="#43566c"/></marker>
+  <g id="layer" fill="#c0dcef" stroke="#407caf" stroke-width="1.5"><circle cy="-22" r="6"/><circle r="6"/><circle cy="22" r="6"/></g>
+  <path id="edges" d="M0 -22L30 -22M0 -22L30 0M0 -22L30 22M0 0L30 -22M0 0H30M0 0L30 22M0 22L30 -22M0 22H30M0 22L30 0" stroke="#8098b0"/>
+ </defs>
+ <g stroke="#be713c" stroke-width="3.4" fill="none" transform="translate(52 60) rotate(-30) scale(1 .78)">
+ <circle r="39"/><circle r="33"/><circle r="27"/><circle r="21"/><circle r="15"/></g>
+ <text x="52" y="115">Coil image</text>
+ <rect x="8" y="130" width="90" height="34" rx="6" fill="#fff4e4" stroke="#d6965c"/><text x="53" y="152">Frequency</text>
+ <g stroke="#43566c" stroke-width="1.6" fill="none" marker-end="url(#arr)"><path d="M98 60H133"/><path d="M99 147H116V96H133"/><path d="M233 63H263"/><path d="M233 96H263"/></g>
+ <rect x="136" y="35" width="94" height="89" rx="10" fill="#eff6fb" stroke="#7da9cb"/>
+ <g transform="translate(153 79)"><use href="#edges"/><use href="#edges" x="30"/><use href="#layer"/><use href="#layer" x="30"/><use href="#layer" x="60"/></g>
+ <text x="183" y="149">ML model</text>
+ <g fill="#e4f6ed" stroke="#72ac93"><rect x="266" y="40" width="74" height="36" rx="6"/><rect x="266" y="84" width="74" height="36" rx="6"/></g>
+ <g font-style="italic" font-size="20"><text x="303" y="65">L</text><text x="303" y="109">Q</text></g>
+</svg>
